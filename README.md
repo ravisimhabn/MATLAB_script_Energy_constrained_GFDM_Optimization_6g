@@ -1,6 +1,9 @@
 ===========================================================
 MATLAB CODE FOR COMPUTATIONAL REPRODUCIBILITY
 ===========================================================
+
+https://doi.org/10.5281/zenodo.24041503
+
 Companion software package for the indexed IEEE publication:
 "Energy-Constrained GFDM Waveform Optimization 
 for Reliable and Efficient 6G Wireless 
