@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this MATLAB simulation code, please cite both the software and the IEEE conference paper below."
+authors:
+  - family-names: "N"
+    given-names: "Ravisimha B"
+  - family-names: "Prasad S"
+    given-names: "Guru"
+title: "MATLAB Simulation Code for Energy-Constrained GFDM Waveform Optimization for Reliable and Efficient 6G Wireless Communications"
+version: 1.0.0
+date-released: 2026-12-01
+url: "https://github.com/ravisimhabn"
+preferred-citation:
+  type: conference-paper
+  authors:
+    - family-names: "N"
+      given-names: "Ravisimha B"
+    - family-names: "Prasad S"
+      given-names: "Guru"
+  title: "Energy-Constrained GFDM Waveform Optimization for Reliable and Efficient 6G Wireless Communications"
+  collection-title: "2026 4th International Conference on Knowledge Engineering and Communication Systems (ICKECS)"
+  publisher:
+    name: "IEEE"
+  year: 2026
+  start: 1
+  end: 8
+  doi: "10.1109/ICKECS70176.2026.11527446"
+  url: "https://doi.org"
